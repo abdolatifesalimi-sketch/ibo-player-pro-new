@@ -1,0 +1,577 @@
+[
+  {
+    "slug": "gerer-chaines-favorites-ibo-player-pro",
+    "cluster": "configuration",
+    "relatedSlugs": [
+      "ajouter-playlist-m3u-ibo-player-pro",
+      "m3u-ou-xtream-codes-ibo-player-pro",
+      "fonctionnalites-application-ibo-player-pro"
+    ],
+    "title": "IBO Player Pro : comment ajouter et gérer ses chaînes favorites ?",
+    "excerpt": "Organisez vos chaînes TV, films et séries préférés dans IBO Player Pro grâce aux dossiers de favoris, au masquage de catégories et au tri rapide.",
+    "date": "01 Décembre 2026",
+    "isoDate": "2026-12-01",
+    "readTime": "5 min de lecture",
+    "category": "Tutoriel",
+    "image": "/src/assets/images/hero_tv_player_1796474379263.jpg",
+    "imageAlt": "Interface Live TV, films et séries IBO Player Pro sur Smart TV et smartphone",
+    "sections": [
+      {
+        "heading": "Ajouter une chaîne ou un film aux favoris",
+        "paragraphs": [
+          "Naviguer parmi des dizaines de milliers de chaînes devient beaucoup plus agréable lorsque vous regroupez vos programmes habituels dans l'onglet Favoris.",
+          "Placez le curseur de votre télécommande sur la chaîne désirée dans la liste Live TV, puis maintenez le bouton OK enfoncé pendant deux secondes pour afficher le menu d'options rapides."
+        ],
+        "bullets": [
+          "Sélectionnez « Ajouter aux favoris » pour épingler la chaîne instantanément.",
+          "Répétez l’opération pour vos films et séries en cours dans la section VOD.",
+          "Utilisez l’icône étoile pour basculer vers votre sélection personnalisée à tout moment."
+        ]
+      },
+      {
+        "heading": "Masquer les groupes de langues inutiles",
+        "paragraphs": [
+          "Dans les paramètres de l'application, la fonction « Hide Categories » vous autorise à décocher les pays ou bouquets que vous ne regardez jamais. Votre interface gagne immédiatement en clarté et en rapidité de chargement."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "renouveler-abonnement-ibo-player-pro",
+    "cluster": "activation",
+    "relatedSlugs": [
+      "activer-ibo-player-pro-apres-installation",
+      "ibo-player-pro-ne-fonctionne-plus-solutions",
+      "reduire-buffering-eviter-coupures-ibo-player-pro"
+    ],
+    "title": "IBO Player Pro : comment renouveler son abonnement ?",
+    "excerpt": "Distinguez le renouvellement de la licence IBO Player Pro (par adresse MAC) de celui d’un abonnement IPTV séparé, vérifiez vos échéances et gardez vos favoris.",
+    "date": "15 Novembre 2026",
+    "isoDate": "2026-11-15",
+    "readTime": "6 min de lecture",
+    "category": "Abonnement",
+    "image": "/src/assets/images/blog_troubleshooting_4k_1796474381149.jpg",
+    "imageAlt": "Écran Smart TV affichant une interface streaming IBO Player Pro en 4K",
+    "sections": [
+      {
+        "heading": "Vérifier la date d’expiration sur votre téléviseur",
+        "paragraphs": [
+          "Avant de procéder au renouvellement, ouvrez l'application sur votre Smart TV ou boîtier Android TV et accédez au menu Paramètres (Settings) puis Informations du compte.",
+          "Vous y trouverez votre adresse MAC unique ainsi que la distinction entre l'échéance de votre licence applicative IBO Player Pro et celle de votre playlist IPTV."
+        ],
+        "bullets": [
+          "Notez précisément votre adresse MAC (exemple : a4:7b:2c:10:88:9e).",
+          "Vérifiez s’il s’agit du renouvellement de votre abonnement IPTV ou de la licence du lecteur IBO Player Pro (deux services distincts).",
+          "Conservez la même adresse MAC afin de ne pas perdre vos listes de favoris."
+        ]
+      },
+      {
+        "heading": "Étapes pour prolonger votre accès sans interruption",
+        "paragraphs": [
+          "Si vous renouvelez un abonnement IPTV 12 mois (39,99 € à 59,99 €), sélectionnez votre formule sur la page d'accueil. Si seule la licence du lecteur arrive à terme, passez par la page Activation (5 € pour 12 mois ou 10 € à vie).",
+          "Une fois le renouvellement validé, redémarrez simplement IBO Player Pro ou cliquez sur « Reload Portal » pour actualiser vos accès."
+        ],
+        "tip": "Astuce : anticipez votre renouvellement 48 heures avant la date d’échéance pour éviter toute interruption lors d’un match ou d’une soirée cinéma."
+      }
+    ]
+  },
+  {
+    "slug": "fonctionnalites-application-ibo-player-pro",
+    "cluster": "configuration",
+    "relatedSlugs": [
+      "ajouter-playlist-m3u-ibo-player-pro",
+      "m3u-ou-xtream-codes-ibo-player-pro",
+      "gerer-chaines-favorites-ibo-player-pro"
+    ],
+    "title": "IBO Player Pro : quelles sont les fonctionnalités de l’application ?",
+    "excerpt": "Tour d’horizon complet des capacités d’IBO Player Pro : compatibilité M3U et Xtream, guide TV EPG, contrôle parental, choix des pistes audio et 4K fluide.",
+    "date": "12 Novembre 2026",
+    "isoDate": "2026-11-12",
+    "readTime": "12 min de lecture",
+    "category": "Présentation",
+    "image": "/src/assets/images/blog_android_box_stream_1796474380539.jpg",
+    "imageAlt": "Lecteur multimédia IBO Player Pro sur téléviseur Ultra HD",
+    "sections": [
+      {
+        "heading": "Un lecteur multimédia pensé pour les grands écrans",
+        "paragraphs": [
+          "IBO Player Pro a été conçu pour offrir une fluidité exemplaire sur les Smart TV récentes comme sur les boîtiers Android. Son moteur de décodage matériel prend en charge les flux H.264, HEVC (H.265) et la 4K UHD sans saccade."
+        ],
+        "bullets": [
+          "Prise en charge native des playlists M3U, M3U Plus et API Xtream Codes.",
+          "Guide électronique des programmes (EPG) clair avec affichage du programme en cours et à venir.",
+          "Changement rapide de piste audio et de sous-titres multilingues sur les contenus VOD.",
+          "Code PIN de contrôle parental configurable par catégorie."
+        ]
+      },
+      {
+        "heading": "Des réglages vidéo adaptés à chaque connexion",
+        "paragraphs": [
+          "Depuis le menu Paramètres, vous pouvez choisir entre le lecteur interne (EXO / VLC / Native) selon le modèle de votre téléviseur afin d'optimiser la synchronisation audio-vidéo et réduire le temps de zapping."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "telecharger-ibo-player-pro-smart-tv-android",
+    "cluster": "installation",
+    "relatedSlugs": [
+      "installer-ibo-player-pro-android-tv",
+      "installer-ibo-player-pro-fire-tv-stick",
+      "installer-ibo-player-pro-windows-pc"
+    ],
+    "title": "Télécharger IBO Player Pro : Guide complet pour Smart TV et Android",
+    "excerpt": "Retrouvez les étapes pour télécharger et installer IBO Player Pro sur Samsung, LG, Android TV, Google TV, Apple TV et Amazon Fire TV Stick.",
+    "date": "06 Novembre 2026",
+    "isoDate": "2026-11-06",
+    "readTime": "5 min de lecture",
+    "category": "Installation",
+    "image": "/src/assets/images/blog_mobile_apple_tv_1796474380299.jpg",
+    "imageAlt": "Appareils compatibles pour télécharger IBO Player Pro",
+    "sections": [
+      {
+        "heading": "Téléchargement depuis les boutiques applicatives",
+        "paragraphs": [
+          "IBO Player Pro est disponible sur les principales boutiques applicatives de Smart TV et boîtiers multimédias. Il n'est pas nécessaire d'utiliser de clé USB sur Samsung, LG ou Android TV."
+        ],
+        "bullets": [
+          "Samsung Smart TV : ouvrez Apps et recherchez « IBO Player Pro ».",
+          "LG Smart TV : ouvrez LG Content Store et lancez la recherche par nom.",
+          "Android TV & Google TV : ouvrez le Google Play Store et installez l’application.",
+          "Apple TV & iOS : disponible depuis l’App Store.",
+          "Windows PC : disponible depuis le Microsoft Store."
+        ]
+      },
+      {
+        "heading": "Premier lancement et période d’essai",
+        "paragraphs": [
+          "Dès la première ouverture, l'écran affiche votre adresse MAC et votre clé d'appareil (Device Key). Conservez ces deux informations précieusement pour activer votre licence ou charger la playlist de votre IPTV abonnement."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "installer-ibo-player-pro-samsung-smart-tv",
+    "cluster": "installation",
+    "relatedSlugs": [
+      "installer-ibo-player-pro-lg-smart-tv",
+      "telecharger-ibo-player-pro-smart-tv-android",
+      "activer-ibo-player-pro-apres-installation"
+    ],
+    "title": "Comment installer IBO Player Pro sur Samsung Smart TV ?",
+    "excerpt": "Apprenez à installer IBO Player Pro sur votre téléviseur Samsung Tizen OS en quelques clics et découvrez comment résoudre les erreurs du Smart Hub.",
+    "date": "03 Novembre 2026",
+    "isoDate": "2026-11-03",
+    "readTime": "5 min de lecture",
+    "category": "Samsung TV",
+    "image": "/src/assets/images/blog_smart_tv_setup_1796474379652.jpg",
+    "imageAlt": "Installation IBO Player Pro sur téléviseur Samsung Smart TV",
+    "sections": [
+      {
+        "heading": "Prérequis pour les téléviseurs Samsung Tizen",
+        "paragraphs": [
+          "Assurez-vous que votre téléviseur Samsung est connecté à Internet et que vous êtes connecté à votre compte Samsung dans le Smart Hub (modèles 2018 et ultérieurs recommandés)."
+        ],
+        "bullets": [
+          "Appuyez sur la touche Home (Maison) de votre télécommande Samsung.",
+          "Sélectionnez « Apps » puis cliquez sur l’icône loupe en haut à droite.",
+          "Tapez « IBO Player Pro », sélectionnez l’icône rouge puis cliquez sur Installer."
+        ]
+      },
+      {
+        "heading": "Que faire si l’application n’apparaît pas ?",
+        "paragraphs": [
+          "Vérifiez que la mise à jour logicielle Tizen est effectuée dans Assistance > Mise à jour du logiciel. Si besoin, réinitialisez le Smart Hub ou vérifiez la région configurée sur votre compte Samsung."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "installer-ibo-player-pro-lg-smart-tv",
+    "cluster": "installation",
+    "relatedSlugs": [
+      "installer-ibo-player-pro-samsung-smart-tv",
+      "appareils-compatibles-ibo-player-pro",
+      "chaines-ne-saffichent-pas-ibo-player-pro"
+    ],
+    "title": "Comment installer IBO Player Pro sur LG Smart TV ?",
+    "excerpt": "Guide complet webOS pour télécharger, lancer et configurer IBO Player Pro sur votre téléviseur LG OLED, QNED ou NanoCell sans boîtier externe.",
+    "date": "31 Octobre 2026",
+    "isoDate": "2026-10-31",
+    "readTime": "5 min de lecture",
+    "category": "LG webOS",
+    "image": "/src/assets/images/blog_troubleshooting_4k_1796474381149.jpg",
+    "imageAlt": "LG Content Store pour installer IBO Player Pro sur LG Smart TV",
+    "sections": [
+      {
+        "heading": "Installation via le LG Content Store",
+        "paragraphs": [
+          "Les téléviseurs LG équipés de webOS 4.0 ou supérieur prennent nativement en charge IBO Player Pro sans aucune manipulation complexe."
+        ],
+        "bullets": [
+          "Appuyez sur la touche Accueil de votre Magic Remote.",
+          "Ouvrez le LG Content Store (ou Apps sur webOS récents).",
+          "Recherchez « IBO Player Pro », validez l’installation puis ouvrez l’application."
+        ]
+      },
+      {
+        "heading": "Optimiser la qualité d’image sur LG OLED",
+        "paragraphs": [
+          "Pour les flux sportifs en 50/60 images par seconde, réglez le mode d'image de votre téléviseur sur Cinéma ou Standard et désactivez la réduction de bruit excessive pour conserver une netteté optimale."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "installer-ibo-player-pro-android-tv",
+    "cluster": "installation",
+    "relatedSlugs": [
+      "installer-ibo-player-pro-fire-tv-stick",
+      "telecharger-ibo-player-pro-smart-tv-android",
+      "appareils-compatibles-ibo-player-pro"
+    ],
+    "title": "Comment installer IBO Player Pro sur Android TV ?",
+    "excerpt": "Suivez notre procédure pas à pas pour installer IBO Player Pro sur Sony Bravia, Philips, TCL, Nvidia Shield et Xiaomi Mi Box sous Android TV ou Google TV.",
+    "date": "29 Octobre 2026",
+    "isoDate": "2026-10-29",
+    "readTime": "5 min de lecture",
+    "category": "Android TV",
+    "image": "/src/assets/images/blog_android_box_stream_1796474380539.jpg",
+    "imageAlt": "Android TV et boîtier multimédia exécutant IBO Player Pro",
+    "sections": [
+      {
+        "heading": "Méthode directe par Google Play Store",
+        "paragraphs": [
+          "Sur tous les appareils certifiés Google TV et Android TV, l'installation ne prend pas plus de trente secondes depuis le Google Play Store."
+        ],
+        "bullets": [
+          "Accédez à l’onglet Applications depuis l’écran d’accueil Android TV.",
+          "Ouvrez Google Play Store et tapez « IBO Player Pro » via le clavier ou le micro.",
+          "Cliquez sur Installer puis lancez l’application pour afficher votre Device ID."
+        ]
+      },
+      {
+        "heading": "Installation alternative via Downloader (APK)",
+        "paragraphs": [
+          "Si votre boîtier Android utilise une version AOSP dépourvue du Play Store complet, vous pouvez installer l'application « Downloader » afin de récupérer le fichier d'installation compatible."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "installer-ibo-player-pro-fire-tv-stick",
+    "cluster": "installation",
+    "relatedSlugs": [
+      "installer-ibo-player-pro-android-tv",
+      "telecharger-ibo-player-pro-smart-tv-android",
+      "reduire-buffering-eviter-coupures-ibo-player-pro"
+    ],
+    "title": "Comment installer IBO Player Pro sur Fire TV Stick ?",
+    "excerpt": "Guide pas à pas pour installer IBO Player Pro sur Amazon Fire TV Stick Lite, HD, 4K et 4K Max à l’aide de l’application Downloader.",
+    "date": "25 Octobre 2026",
+    "isoDate": "2026-10-25",
+    "readTime": "6 min de lecture",
+    "category": "Fire TV",
+    "image": "/src/assets/images/blog_android_box_stream_1796474380539.jpg",
+    "imageAlt": "Clé HDMI streaming et télécommande sur téléviseur avec IBO Player Pro",
+    "sections": [
+      {
+        "heading": "Activer les options pour développeurs sur Fire OS",
+        "paragraphs": [
+          "Les clés Amazon Fire TV Stick nécessitent d'autoriser l'installation depuis Downloader pour charger les lecteurs multimédias compatibles."
+        ],
+        "bullets": [
+          "Allez dans Paramètres > Ma Fire TV > À propos et cliquez 7 fois sur le nom de l’appareil.",
+          "Revenez dans Options pour les développeurs et activez « Installer des applis inconnues » pour Downloader.",
+          "Installez Downloader depuis l’Appstore Amazon puis téléchargez IBO Player Pro."
+        ]
+      },
+      {
+        "heading": "Conseil de fluidité sur Fire TV Stick 4K",
+        "paragraphs": [
+          "Branchez toujours votre Fire TV Stick sur son adaptateur secteur mural plutôt que sur le port USB du téléviseur afin de garantir une alimentation stable au processeur vidéo."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "compatibilite-ibo-player-pro-apple-tv",
+    "cluster": "compatibilite",
+    "relatedSlugs": [
+      "appareils-compatibles-ibo-player-pro",
+      "telecharger-ibo-player-pro-smart-tv-android",
+      "activer-ibo-player-pro-apres-installation"
+    ],
+    "title": "IBO Player Pro est-il compatible avec Apple TV ?",
+    "excerpt": "Découvrez les modèles d’Apple TV HD et Apple TV 4K pris en charge, les prérequis tvOS et comment synchroniser votre playlist sur iPhone et iPad.",
+    "date": "22 Octobre 2026",
+    "isoDate": "2026-10-22",
+    "readTime": "4 min de lecture",
+    "category": "Apple TV",
+    "image": "/src/assets/images/blog_mobile_apple_tv_1796474380299.jpg",
+    "imageAlt": "Apple TV 4K, iPad et iPhone compatibles avec IBO Player Pro",
+    "sections": [
+      {
+        "heading": "Modèles Apple TV et versions tvOS supportés",
+        "paragraphs": [
+          "Oui, IBO Player Pro est compatible avec l'Apple TV HD (4e génération) et toutes les générations d'Apple TV 4K fonctionnant sous tvOS 14 ou version ultérieure, ainsi qu'avec iPhone et iPad sous iOS/iPadOS."
+        ],
+        "bullets": [
+          "Ouvrez l’App Store directement depuis votre Apple TV.",
+          "Téléchargez l’application et notez l’adresse MAC affichée à l’écran.",
+          "Activez la licence du lecteur ou chargez la playlist de votre abonnement IPTV pour profiter du rendu fluide tvOS."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "installer-ibo-player-pro-windows-pc",
+    "cluster": "installation",
+    "relatedSlugs": [
+      "telecharger-ibo-player-pro-smart-tv-android",
+      "ajouter-playlist-m3u-ibo-player-pro",
+      "appareils-compatibles-ibo-player-pro"
+    ],
+    "title": "Comment installer et utiliser IBO Player Pro sur Windows PC ?",
+    "excerpt": "Téléchargez la version Windows depuis le Microsoft Store ou utilisez votre ordinateur portable pour regarder vos chaînes et gérer vos playlists.",
+    "date": "20 Octobre 2026",
+    "isoDate": "2026-10-20",
+    "readTime": "5 min de lecture",
+    "category": "Windows & Mac",
+    "image": "/src/assets/images/blog_playlist_config_1796474381764.jpg",
+    "imageAlt": "Ordinateur de bureau Windows configuré avec IBO Player Pro",
+    "sections": [
+      {
+        "heading": "Installation rapide via le Microsoft Store",
+        "paragraphs": [
+          "Les utilisateurs Windows 10 et Windows 11 peuvent installer IBO Player Pro directement depuis le Microsoft Store sans émulateur ni logiciel tiers."
+        ],
+        "bullets": [
+          "Ouvrez le Microsoft Store sur votre PC Windows.",
+          "Recherchez IBO Player Pro et cliquez sur Obtenir.",
+          "Lancez le lecteur et importez votre lien M3U ou vos identifiants Xtream Codes."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "activer-ibo-player-pro-apres-installation",
+    "cluster": "activation",
+    "relatedSlugs": [
+      "renouveler-abonnement-ibo-player-pro",
+      "ajouter-playlist-m3u-ibo-player-pro",
+      "m3u-ou-xtream-codes-ibo-player-pro"
+    ],
+    "title": "Comment activer IBO Player Pro après installation ?",
+    "excerpt": "Trouvez votre adresse MAC et votre Device Key, sélectionnez votre durée d’activation et chargez votre première playlist M3U ou Xtream en quelques minutes.",
+    "date": "13 Octobre 2026",
+    "isoDate": "2026-10-13",
+    "readTime": "5 min de lecture",
+    "category": "Activation",
+    "image": "/src/assets/images/hero_tv_player_1796474379263.jpg",
+    "imageAlt": "Écran d’accueil et paramètres IBO Player Pro sur Smart TV et mobile",
+    "sections": [
+      {
+        "heading": "Repérer votre adresse MAC sur l’écran d’accueil",
+        "paragraphs": [
+          "Lors du premier lancement d'IBO Player Pro, un encadré affiche automatiquement votre adresse MAC (12 caractères séparés par des deux-points) ainsi que votre Device Key après les 7 jours d'essai."
+        ],
+        "bullets": [
+          "Accédez à la page Activation sur notre site iboplayerpro.store.",
+          "Renseignez l’adresse MAC exacte et sélectionnez 12 Mois (5 €) ou À Vie (10 €) pour débloquer le lecteur.",
+          "Validez et redémarrez l’application sur votre écran pour confirmer le statut actif, puis ajoutez votre playlist IPTV."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ajouter-playlist-m3u-ibo-player-pro",
+    "cluster": "configuration",
+    "relatedSlugs": [
+      "m3u-ou-xtream-codes-ibo-player-pro",
+      "gerer-chaines-favorites-ibo-player-pro",
+      "chaines-ne-saffichent-pas-ibo-player-pro"
+    ],
+    "title": "Comment ajouter une playlist M3U sur IBO Player Pro ?",
+    "excerpt": "Apprenez à saisir votre URL M3U ou vos paramètres Xtream Codes dans l’interface de gestion, synchroniser votre écran et corriger les erreurs de lien.",
+    "date": "11 Octobre 2026",
+    "isoDate": "2026-10-11",
+    "readTime": "5 min de lecture",
+    "category": "Configuration",
+    "image": "/src/assets/images/blog_playlist_config_1796474381764.jpg",
+    "imageAlt": "Configuration d’une playlist M3U sur IBO Player Pro",
+    "sections": [
+      {
+        "heading": "Importer votre lien M3U sans faute de frappe",
+        "paragraphs": [
+          "Pour éviter d'avoir à taper une longue adresse URL à la télécommande, IBO Player Pro permet d'ajouter votre playlist depuis un navigateur PC ou smartphone à l'aide de votre Device ID et Device Key."
+        ],
+        "bullets": [
+          "Donnez un nom clair à votre playlist (ex. : TV Maison).",
+          "Collez l’URL M3U complète en vérifiant l’absence d’espace avant ou après.",
+          "Enregistrez puis sélectionnez « Reload » dans l’application sur votre téléviseur."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "m3u-ou-xtream-codes-ibo-player-pro",
+    "cluster": "configuration",
+    "relatedSlugs": [
+      "ajouter-playlist-m3u-ibo-player-pro",
+      "fonctionnalites-application-ibo-player-pro",
+      "chaines-ne-saffichent-pas-ibo-player-pro"
+    ],
+    "title": "M3U ou Xtream Codes sur IBO Player Pro : quelles différences ?",
+    "excerpt": "Comparez les deux méthodes de connexion disponibles sur IBO Player Pro pour savoir laquelle offre le chargement EPG le plus rapide et la meilleure stabilité.",
+    "date": "07 Octobre 2026",
+    "isoDate": "2026-10-07",
+    "readTime": "6 min de lecture",
+    "category": "Guide Technique",
+    "image": "/src/assets/images/blog_playlist_config_1796474381764.jpg",
+    "imageAlt": "Comparaison M3U et Xtream Codes API sur IBO Player Pro",
+    "sections": [
+      {
+        "heading": "Comprendre la différence entre M3U et Xtream API",
+        "paragraphs": [
+          "Bien que les deux formats donnent accès aux mêmes chaînes et contenus VOD, la méthode Xtream Codes sépare l'adresse du serveur, l'identifiant et le mot de passe pour une meilleure gestion du guide TV (EPG) et des vignettes."
+        ],
+        "bullets": [
+          "M3U : un seul lien URL regroupant tout le catalogue ; idéal pour un import rapide.",
+          "Xtream Codes : chargement structuré (Live, VOD, Séries, Replay) et mises à jour automatiques plus rapides."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "appareils-compatibles-ibo-player-pro",
+    "cluster": "compatibilite",
+    "relatedSlugs": [
+      "compatibilite-ibo-player-pro-apple-tv",
+      "installer-ibo-player-pro-samsung-smart-tv",
+      "installer-ibo-player-pro-lg-smart-tv"
+    ],
+    "title": "Quels sont les appareils compatibles avec IBO Player Pro ?",
+    "excerpt": "Liste complète des téléviseurs connectés, boîtiers multimédias, tablettes et ordinateurs compatibles avec IBO Player Pro en 2026.",
+    "date": "04 Octobre 2026",
+    "isoDate": "2026-10-04",
+    "readTime": "5 min de lecture",
+    "category": "Compatibilité",
+    "image": "/src/assets/images/blog_mobile_apple_tv_1796474380299.jpg",
+    "imageAlt": "Multi-appareils compatibles IBO Player Pro",
+    "sections": [
+      {
+        "heading": "Compatibilité universelle dans tout le foyer",
+        "paragraphs": [
+          "Que vous regardiez votre IPTV abonnement dans votre salon sur un grand écran OLED ou en déplacement sur votre tablette, IBO Player Pro s'adapte à tous les systèmes modernes."
+        ],
+        "bullets": [
+          "Smart TV : Samsung Tizen OS (2018+) et LG webOS (4.0+).",
+          "Boîtiers TV : Nvidia Shield TV, Xiaomi Mi Box S, Chromecast avec Google TV, Formuler.",
+          "Clés HDMI : Amazon Fire TV Stick HD, 4K, 4K Max et Fire TV Cube.",
+          "Écosystème Apple & Mobiles : Apple TV, iPhone, iPad, Android, PC Windows et Mac."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ibo-player-pro-ne-fonctionne-plus-solutions",
+    "cluster": "depannage",
+    "relatedSlugs": [
+      "chaines-ne-saffichent-pas-ibo-player-pro",
+      "reduire-buffering-eviter-coupures-ibo-player-pro",
+      "renouveler-abonnement-ibo-player-pro"
+    ],
+    "title": "IBO Player Pro ne fonctionne plus : causes et solutions rapides",
+    "excerpt": "Votre lecteur affiche un écran noir ou refuse de charger le portail ? Suivez nos 7 vérifications essentielles pour rétablir l’accès en quelques minutes.",
+    "date": "02 Octobre 2026",
+    "isoDate": "2026-10-02",
+    "readTime": "6 min de lecture",
+    "category": "Dépannage",
+    "image": "/src/assets/images/blog_troubleshooting_4k_1796474381149.jpg",
+    "imageAlt": "Résolution des problèmes de connexion sur IBO Player Pro",
+    "sections": [
+      {
+        "heading": "7 vérifications essentielles en cas de blocage ou d’écran noir",
+        "paragraphs": [
+          "Dans la grande majorité des cas, un blocage soudain provient d'une mise en veille prolongée du téléviseur, d'un cache saturé, d'un lecteur vidéo inadapté au flux ou d'une expiration de la période d'essai de 7 jours."
+        ],
+        "bullets": [
+          "1. Débranchez électriquement la TV ou le boîtier pendant 30 secondes pour vider la mémoire vive.",
+          "2. Vérifiez que l’écran ne mentionne pas « Trial Expired » (licence d’essai terminée).",
+          "3. Confirmez la validité de votre abonnement IPTV auprès de votre fournisseur.",
+          "4. Testez votre connexion Internet avec une autre application vidéo (YouTube, navigateur).",
+          "5. Changez de lecteur interne (VLC / EXO / Native) dans les réglages si l’écran reste noir avec le son.",
+          "6. Mettez à jour l’application IBO Player Pro depuis la boutique de votre téléviseur.",
+          "7. Redémarrez votre box Internet (routeur) pour renouveler le bail DHCP et le routage réseau."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "chaines-ne-saffichent-pas-ibo-player-pro",
+    "cluster": "depannage",
+    "relatedSlugs": [
+      "ibo-player-pro-ne-fonctionne-plus-solutions",
+      "ajouter-playlist-m3u-ibo-player-pro",
+      "reduire-buffering-eviter-coupures-ibo-player-pro"
+    ],
+    "title": "IBO Player Pro : pourquoi les chaînes ne s’affichent pas ?",
+    "excerpt": "Liste vide ou erreur de chargement de playlist ? Apprenez à diagnostiquer le lien M3U, le statut d’activation et le pare-feu réseau.",
+    "date": "28 Septembre 2026",
+    "isoDate": "2026-09-28",
+    "readTime": "5 min de lecture",
+    "category": "Dépannage",
+    "image": "/src/assets/images/blog_playlist_config_1796474381764.jpg",
+    "imageAlt": "Vérification de la playlist M3U et des paramètres IBO Player Pro sur écran",
+    "sections": [
+      {
+        "heading": "Contrôler le format du lien et le rechargement du portail",
+        "paragraphs": [
+          "Si le menu reste bloqué sur « Loading » ou affiche zéro chaîne, vérifiez d'abord qu'aucun caractère n'a été coupé lors du copier-coller de votre URL M3U ou que votre serveur DNS n'interfère pas."
+        ],
+        "bullets": [
+          "Cliquez sur « Reload Portal » depuis le menu principal.",
+          "Vérifiez l’absence de caractères spéciaux erronés dans vos identifiants Xtream.",
+          "Configurez le DNS de votre téléviseur sur 1.1.1.1 ou 8.8.8.8 en cas de blocage FAI.",
+          "Vérifiez dans les paramètres si certains groupes de pays n’ont pas été masqués via « Hide Categories »."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "reduire-buffering-eviter-coupures-ibo-player-pro",
+    "cluster": "depannage",
+    "relatedSlugs": [
+      "ibo-player-pro-ne-fonctionne-plus-solutions",
+      "chaines-ne-saffichent-pas-ibo-player-pro",
+      "installer-ibo-player-pro-fire-tv-stick"
+    ],
+    "title": "IBO Player Pro : comment réduire le buffering et éviter les coupures ?",
+    "excerpt": "8 réglages concrets pour stabiliser le streaming 4K sur Smart TV et supprimer la mise en mémoire tampon lors des directs.",
+    "date": "25 Septembre 2026",
+    "isoDate": "2026-09-25",
+    "readTime": "7 min de lecture",
+    "category": "Optimisation",
+    "image": "/src/assets/images/blog_android_box_stream_1796474380539.jpg",
+    "imageAlt": "Streaming 4K fluide sans buffering sur IBO Player Pro",
+    "sections": [
+      {
+        "heading": "8 réglages réseau et lecteur pour un streaming 4K sans coupure",
+        "paragraphs": [
+          "Les flux Full HD et 4K exigent une bande passante régulière sans perte de paquets. Un Wi-Fi 2,4 GHz encombré ou un décodeur mal adapté suffit souvent à provoquer des micro-coupures."
+        ],
+        "bullets": [
+          "1. Reliez votre Smart TV ou boîtier TV en câble Ethernet RJ45 dès que possible.",
+          "2. Sinon, basculez votre connexion sans fil sur la bande Wi-Fi 5 GHz de votre box Internet.",
+          "3. Augmentez légèrement la taille du tampon (Buffer Size) dans les paramètres d’IBO Player Pro.",
+          "4. Activez l’accélération matérielle ou testez le lecteur EXO / VLC selon votre appareil.",
+          "5. Fermez les applications en arrière-plan sur Android TV / Fire TV pour libérer de la mémoire RAM.",
+          "6. Limitez les téléchargements lourds simultanés sur les autres appareils du foyer.",
+          "7. Configurez des serveurs DNS rapides (1.1.1.1 ou 8.8.8.8) pour réduire la latence de résolution.",
+          "8. Sélectionnez le flux Full HD (1080p) plutôt que 4K si votre débit descendant est inférieur à 25 Mb/s."
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,184 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/poppins-400-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/poppins-500-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/poppins-600-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/poppins-700-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('/fonts/poppins-800-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  src: url('/fonts/poppins-800-italic-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@theme {
+  --font-sans: 'Poppins', sans-serif;
+  --font-display: 'Poppins', sans-serif;
+  --font-serif: 'Poppins', sans-serif;
+  --font-mono: 'Poppins', sans-serif;
+  --default-font-family: 'Poppins', sans-serif;
+  --default-mono-font-family: 'Poppins', sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #000000;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  body {
+    background-color: #000000;
+    color: #ffffff;
+    overflow-x: hidden;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+    text-wrap: balance;
+  }
+
+  button, input, select, textarea, optgroup, code, kbd, samp, pre {
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.btn-red-gradient {
+  background: linear-gradient(135deg, #e50914 0%, #b91c1c 100%);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), filter 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-red-gradient:hover {
+  filter: brightness(1.12);
+}
+
+.btn-red-gradient:active {
+  transform: scale(0.98);
+}
+
+.pricing-card-crimson {
+  background: linear-gradient(180deg, #4b080b 0%, #340507 55%, #230305 100%);
+  border: 1px solid rgba(185, 28, 28, 0.45);
+}
+
+.pricing-card-crimson-featured {
+  background: linear-gradient(180deg, #640a0e 0%, #440609 55%, #2c0406 100%);
+  border: 1px solid rgba(229, 9, 20, 0.65);
+}
+
+.faq-bar-crimson {
+  background: linear-gradient(90deg, #3c0608 0%, #5c090c 100%);
+  border: 1px solid rgba(185, 28, 28, 0.35);
+}
+
+.faq-bar-crimson:hover {
+  background: linear-gradient(90deg, #49070a 0%, #6d0b0f 100%);
+  border-color: rgba(229, 9, 20, 0.55);
+}
+
+.payment-grid-3d {
+  perspective: 900px;
+}
+
+.payment-btn-3d {
+  position: relative;
+  transform-style: preserve-3d;
+  transform: rotateX(6deg);
+  background: linear-gradient(180deg, #ffffff 0%, #fbfcfd 75%, #f1f5f9 100%);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-bottom: 3px solid #cbd5e1;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 1),
+    0 3px 0 #94a3b8,
+    0 7px 14px rgba(0, 0, 0, 0.65);
+  transition:
+    transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.payment-btn-3d::before {
+  content: '';
+  position: absolute;
+  inset: 1px 2px auto 2px;
+  height: 40%;
+  border-radius: 6px 6px 50% 50% / 6px 6px 4px 4px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.85) 0%, rgba(255, 255, 255, 0) 100%);
+  pointer-events: none;
+}
+
+.payment-btn-3d:hover {
+  transform: rotateX(0deg) rotateY(-4deg) translateY(-2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 1),
+    0 5px 0 #94a3b8,
+    0 11px 20px rgba(0, 0, 0, 0.78);
+}
+
+.hero-vignette {
+  background: radial-gradient(ellipse 88% 84% at 50% 50%, transparent 62%, #000000 98%);
+}
+
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 560px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .btn-red-gradient,
+  .payment-btn-3d {
+    transition: none;
+  }
+}

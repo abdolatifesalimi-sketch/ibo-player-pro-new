@@ -1,0 +1,6 @@
+{
+  "name": "IBO Player Pro",
+  "description": "IPTV abonnement 4K et Full HD compatible IBO Player Pro, activation de licence par adresse MAC et guides d’installation pour Smart TV, Android TV, Fire TV Stick et Apple TV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
